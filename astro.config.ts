@@ -26,7 +26,6 @@ import rehypeKatex from "rehype-katex";
 
 export default defineConfig({
   site: config.site.url,
-  base: "/ds-website",
   integrations: [
     mdx(),
     sitemap({
